@@ -155,3 +155,17 @@ g++ -std=c++17 -Wall -Wextra -O2 -static Ejercicios\Resueltos\07_fusionar_listas
 El flag `-static` evita depender de las DLL de MinGW al ejecutar. En otros equipos puedes
 quitarlo. Con Code::Blocks, Dev-C++ o Visual Studio: crea un proyecto, pega el `.cpp` y
 pulsa *Build and Run*.
+
+---
+
+## 📌 Resumen de lo que debes saber para el examen
+
+1. **Dibujar antes de programar**: estado inicial, estado final, y qué punteros cambian.
+2. **Los cuatro casos límite** de toda lista: vacía, un elemento, eliminar el primero,
+   eliminar el último, y un valor que no existe.
+3. **Regla de oro de memoria**: *guardar → puentear → borrar*.
+4. **Cada `new` tiene su `delete`**; el destructor de la lista lo resuelve todo.
+5. **Complejidad**: la lista simplemente enlazada es O(n) para casi todo; el ABB es O(log n);
+   la pila y la cola son O(1) si guardas los dos extremos.
+6. **En un ABB el recorrido in-orden sale ordenado**: es la propiedad que lo hace útil.
+7. **Nunca** acceder al nodo que se acaba de borrar: copia su dato primero.
