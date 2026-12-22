@@ -6,7 +6,7 @@ solo usa la biblioteca estándar, compila sin errores ni advertencias
 funcionamiento de cada método.
 
 ```powershell
-.\compilar_plantillas.bat        # compila y ejecuta las 7
+.\compilar_plantillas.bat        # compila y ejecuta todas
 .\compilar_plantillas.bat 03     # solo la circular
 ```
 
@@ -22,6 +22,8 @@ funcionamiento de cada método.
 | 08 | [`08_pila_completa.cpp`](08_pila_completa.cpp) | **Pila de examen**: copia profunda (`operator=`), `contar`, `busca`, `vecesQueAparece`, `desapilarN`, `invertir` (recursivo), `duplicar`, `ordenarMayorArriba`; `PilaMin` (mínimo en O(1)); aplicaciones: invertir cadena, decimal → binario, palíndromo |
 | 09 | [`09_cola_completa.cpp`](09_cola_completa.cpp) | **Cola de examen**: copia profunda, `busca`, `invertir`, `rotar`; `ColaCircular` genérica; `Deque` completo; aplicaciones: **BFS en laberinto**, palíndromo con deque, **cola con dos pilas** |
 | 10 | [`10_cola_prioridad.cpp`](10_cola_prioridad.cpp) | `ColaPrioridad` (inserción ordenada, FIFO entre iguales), `PilaPrioridad` (LIFO entre iguales) y `ColaPrioridadHeap` (montículo, O(log n)) |
+| 11 | [`11_arbol_avl.cpp`](11_arbol_avl.cpp) | **AVL**: factor de equilibrio, las 4 rotaciones (`rotacionDerecha` LL, `rotacionIzquierda` RR, `rotacionIzquierdaDerecha` LR, `rotacionDerechaIzquierda` RL), `insertar`, `borrar` con rebalanceo, `buscar`, recorridos, `altura`, `validar`, `mostrarArbol` |
+| 12 | [`12_arbol_binario.cpp`](12_arbol_binario.cpp) | **Árbol binario general**: `insertarPorNiveles`, `insertarHijo`, pre/in/post-orden, `porNiveles`, `altura`, `contarNodos`, `contarHojas`, `contarConUnHijo`, `esLleno`, `esCompleto`, `esPerfecto`, `esBalanceado`, `espejo`, copia profunda, `igualA`, `buscar`, `minimo`, `maximo`, `caminoHasta`, `ancestroComunMasBajo`, `diametro`, `mostrarAcostado` |
 
 ---
 

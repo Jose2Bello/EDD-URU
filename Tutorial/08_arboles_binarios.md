@@ -29,8 +29,8 @@ y todo lo del subárbol derecho es **mayor**.
 Por eso "dividir y vencerás" es tan poderoso.
 
 ⚠️ El ABB **no siempre** es balanceado. Si insertas 1, 2, 3, 4, 5, se convierte en una
-lista y todo pasa a ser O(n). La solución son los **AVL** o **rojo-negro**, que los
-implementa la librería estándar (`std::set`, `std::map`).
+lista y todo pasa a ser O(n). La solución son los **[AVL](12_arboles_avl.md)** o
+**rojo-negro**, que se implementan en la librería estándar (`std::set`, `std::map`).
 
 ---
 
@@ -295,6 +295,11 @@ los nodos) también se puede hacer con dos punteros como en una lista doble.
 | Borrar | O(log n) | O(n) |
 | Recorrer (cualquiera) | O(n) | O(n) |
 | Obtener mínimo / máximo | O(log n) | O(n) |
+
+---
+
+Ver también: [12. Árboles AVL y rotaciones](12_arboles_avl.md) ·
+[13. Árbol binario general](13_arbol_binario_general.md)
 
 ---
 
