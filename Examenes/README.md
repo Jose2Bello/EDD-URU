@@ -1,51 +1,33 @@
 # Exámenes de laboratorio de EDD
 
-Resoluciones de exámenes y laboratorios, agrupadas por evaluación.
+Esta carpeta reúne **guías con los enunciados** de los exámenes y laboratorios, agrupadas
+por evaluación. No se incluye el código resuelto: el objetivo es conservar la explicación
+de lo que se pedía para practicar o repasar el tema.
 
 ## Laboratorio 1
 
-| Archivo | Enunciado | Ejecución |
-|---|---|---|
-| [`Lab1/ExamenLab1Parte1.cpp`](Lab1/ExamenLab1Parte1.cpp) | Revertir una lista doblemente enlazada en un solo recorrido | Demostración automática |
-| [`Lab1/ExamenLab1Parte2.cpp`](Lab1/ExamenLab1Parte2.cpp) | Eliminar nodos por saltos en una lista circular doble | Pide cantidad de nodos y saltos por teclado |
+| Guía | Tema |
+|---|---|
+| [`Lab1/ExamenLab1Parte1.md`](Lab1/ExamenLab1Parte1.md) | Revertir una lista doblemente enlazada en un solo recorrido |
+| [`Lab1/ExamenLab1Parte2.md`](Lab1/ExamenLab1Parte2.md) | Eliminar nodos por saltos en una lista circular doble |
 
 ## Laboratorio 2
 
-| Archivo | Enunciado | Ejecución |
-|---|---|---|
-| [`Lab2/ExamenLab2Parte1.cpp`](Lab2/ExamenLab2Parte1.cpp) | Ordenar una pila de mayor a menor usando solo pilas | Demostración automática |
-| [`Lab2/ExamenLab2Parte2.cpp`](Lab2/ExamenLab2Parte2.cpp) | Evaluar sumas y restas con una pila (máximo 5 operaciones) | Pide una expresión por teclado |
+| Guía | Tema |
+|---|---|
+| [`Lab2/ExamenLab2Parte1.md`](Lab2/ExamenLab2Parte1.md) | Ordenar una pila de mayor a menor usando solo pilas |
+| [`Lab2/ExamenLab2Parte2.md`](Lab2/ExamenLab2Parte2.md) | Evaluar sumas y restas con una pila (máximo 5 operaciones) |
 
 ## Examen de árboles
 
-| Archivo | Enunciado | Ejecución |
-|---|---|---|
-| [`Arboles/ExamenParte1.cpp`](Arboles/ExamenParte1.cpp) | Árbol por niveles donde cada nivel supera al siguiente, con inserción y eliminación | Menú interactivo |
-| [`Arboles/ExamenParte2.cpp`](Arboles/ExamenParte2.cpp) | Rama raíz-hoja de menor suma y árbol binario balanceado con esos nodos | Demostración automática |
-| [`Arboles/examenArbolesBello.rar`](Arboles/examenArbolesBello.rar) | Entrega original empaquetada del examen de árboles | Archivo comprimido |
-
-Cada archivo se compila individualmente:
-
-```powershell
-g++ -std=c++17 -Wall -Wextra -O2 -static Examenes\Lab1\ExamenLab1Parte1.cpp -o Examenes\Lab1\ExamenLab1Parte1.exe
-.\Examenes\Lab1\ExamenLab1Parte1.exe
-```
-
-Los exámenes interactivos se ejecutan manualmente.
-
-## Equivalencias con los nombres originales
-
-Los archivos estaban sueltos en la raíz del repositorio. Se renombraron para mantener
-un orden consistente:
-
-| Nombre original | Ubicación actual |
+| Guía | Tema |
 |---|---|
-| `ExameLabBello.cpp` | `Examenes/Lab1/ExamenLab1Parte1.cpp` |
-| `ExamenLabBello2.cpp` | `Examenes/Lab1/ExamenLab1Parte2.cpp` |
-| `ExamenLab2JoseBello.cpp` | `Examenes/Lab2/ExamenLab2Parte1.cpp` |
-| `ExamenLab2parte2bello.cpp` | `Examenes/Lab2/ExamenLab2Parte2.cpp` |
-| `examenArboles/ExamenParte1.cpp` | `Examenes/Arboles/ExamenParte1.cpp` |
-| `examenArboles/ExamenParte2.cpp` | `Examenes/Arboles/ExamenParte2.cpp` |
-| `examenArboles/examenArbolesBello.rar` | `Examenes/Arboles/examenArbolesBello.rar` |
+| [`Arboles/ExamenParte1.md`](Arboles/ExamenParte1.md) | Árbol binario ordenado por niveles, con inserción y eliminación |
+| [`Arboles/ExamenParte2.md`](Arboles/ExamenParte2.md) | Rama raíz-hoja de menor suma y árbol binario balanceado con esos nodos |
+
+## Contenido de cada guía
+
+Cada archivo incluye el enunciado, qué se pide resolver, las condiciones y casos límite a
+considerar y qué se evalúa. Las guías no contienen implementación ni código de solución.
 
 Volver al [README principal](../README.md).

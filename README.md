@@ -111,7 +111,9 @@ Cada archivo empieza con el **enunciado completo** en un bloque de comentario, s
 
 ## 🧪 Prácticas y exámenes
 
-El código suelto que estaba en la raíz quedó agrupado por tipo:
+El código de las prácticas y los exámenes que estaba suelto en la raíz quedó agrupado
+por tipo. En `Examenes/` se conservan **solo guías con los enunciados**, sin código
+resuelto.
 
 ### [`Practicas/`](Practicas/README.md)
 
@@ -124,14 +126,14 @@ El código suelto que estaba en la raíz quedó agrupado por tipo:
 
 ### [`Examenes/`](Examenes/README.md)
 
-| Archivo | Tema |
+| Guía | Tema |
 |---|---|
-| [`Lab1/ExamenLab1Parte1.cpp`](Examenes/Lab1/ExamenLab1Parte1.cpp) | Revertir una lista doblemente enlazada en un recorrido |
-| [`Lab1/ExamenLab1Parte2.cpp`](Examenes/Lab1/ExamenLab1Parte2.cpp) | Eliminar nodos por saltos en lista circular doble |
-| [`Lab2/ExamenLab2Parte1.cpp`](Examenes/Lab2/ExamenLab2Parte1.cpp) | Ordenar una pila usando solo pilas |
-| [`Lab2/ExamenLab2Parte2.cpp`](Examenes/Lab2/ExamenLab2Parte2.cpp) | Evaluar sumas y restas con una pila |
-| [`Arboles/ExamenParte1.cpp`](Examenes/Arboles/ExamenParte1.cpp) | Árbol ordenado por niveles |
-| [`Arboles/ExamenParte2.cpp`](Examenes/Arboles/ExamenParte2.cpp) | Rama de menor suma y árbol binario balanceado |
+| [`Lab1/ExamenLab1Parte1.md`](Examenes/Lab1/ExamenLab1Parte1.md) | Revertir una lista doblemente enlazada en un recorrido |
+| [`Lab1/ExamenLab1Parte2.md`](Examenes/Lab1/ExamenLab1Parte2.md) | Eliminar nodos por saltos en lista circular doble |
+| [`Lab2/ExamenLab2Parte1.md`](Examenes/Lab2/ExamenLab2Parte1.md) | Ordenar una pila usando solo pilas |
+| [`Lab2/ExamenLab2Parte2.md`](Examenes/Lab2/ExamenLab2Parte2.md) | Evaluar sumas y restas con una pila |
+| [`Arboles/ExamenParte1.md`](Examenes/Arboles/ExamenParte1.md) | Árbol ordenado por niveles |
+| [`Arboles/ExamenParte2.md`](Examenes/Arboles/ExamenParte2.md) | Rama de menor suma y árbol binario balanceado |
 
 ---
 
