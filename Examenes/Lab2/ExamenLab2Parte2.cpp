@@ -1,3 +1,7 @@
+/*2. crear un programa que procese los caracteres de un string similar a: "4+5"  y de el resultado
+de las operaciones, los strings tiene maximo 5 operaciones entre suma y resta.
+ej de strings "6+8-4"
+"2+5+5+5+65-1"*/
 /* Procesar sumas y restas usando pilas. */
 
 #include <iostream>
@@ -72,7 +76,6 @@ int main() {
                 cout << "Expresion invalida.\n";
                 return 1;
             }
-
             if (operacion == '+')
                 resultado += numero;
             else
@@ -105,4 +108,6 @@ int main() {
 
     cout << "Resultado: " << resultado << "\n";
     return 0;
+    
+    
 }

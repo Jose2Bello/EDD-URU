@@ -15,7 +15,7 @@ private:
     };
 
     Nodo* cima;
-
+ 
     void liberar() {
         while (cima != nullptr) {
             Nodo* borrar = cima;
@@ -94,6 +94,8 @@ int main() {
     pila.apilar(7);
     pila.apilar(2);
     pila.apilar(8);
+    pila.apilar(129);
+    pila.apilar(67); 
     pila.apilar(3);
 
     cout << "Pila inicial (cima a fondo): ";
