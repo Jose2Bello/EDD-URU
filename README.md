@@ -6,16 +6,22 @@ real de cada programa está pegada al final de su archivo, en la sección
 `=== SALIDA ESPERADA ===`.
 
 ```
-edd/
+EDD/
 ├── README.md                    <- estás aquí (índice general)
-├── compilar_todo.bat            <- compila y ejecuta todos los ejercicios
-├── compilar_plantillas.bat      <- compila y ejecuta todas las plantillas
-├── PracticaEDD.cpp              <- tu código original (lista simple)
-├── Tutorial/                    <- teoría en Markdown (léelo en orden)
-├── Plantillas/                  <- código base listo para copiar y pegar
-└── Ejercicios/
-    ├── Enunciados/              <- los 14 enunciados, sin resolver
-    └── Resueltos/               <- los 14 ejercicios con solución comentada
+├── compilar_todo.bat            <- compila y ejecuta los 18 ejercicios
+├── compilar_plantillas.bat      <- compila y ejecuta las 12 plantillas
+├── compilar_practicas.bat       <- compila las prácticas (sin ejecutarlas)
+├── compilar_examenes.bat        <- compila los exámenes (sin ejecutarlos)
+├── Tutorial/                    <- 13 tutoriales en Markdown (léelos en orden)
+├── Plantillas/                  <- 12 plantillas base listas para copiar y pegar
+├── Ejercicios/
+│   ├── Enunciados/              <- los 18 enunciados, sin resolver
+│   └── Resueltos/               <- los 18 ejercicios con solución comentada
+├── Practicas/                   <- prácticas de clase (incluye PracticaEDD.cpp original)
+└── Examenes/
+    ├── Lab1/                    <- examen de laboratorio 1 (partes 1 y 2)
+    ├── Lab2/                    <- examen de laboratorio 2 (partes 1 y 2)
+    └── Arboles/                 <- examen de árboles (partes 1 y 2)
 ```
 
 ---
@@ -23,7 +29,7 @@ edd/
 ## ⚡ Empieza por aquí: las plantillas
 
 Si solo quieres **copiar una estructura y usarla en tu práctica**, ve directo a
-[`Plantillas/`](Plantillas/README.md). Los 7 archivos están listos, compilan sin
+[`Plantillas/`](Plantillas/README.md). Las 12 plantillas están listas, compilan sin
 advertencias y traen un `main` de prueba:
 
 | # | Plantilla |
@@ -38,6 +44,8 @@ advertencias y traen un `main` de prueba:
 | 08 | [Pila completa (de examen)](Plantillas/08_pila_completa.cpp) |
 | 09 | [Cola completa + deque + BFS](Plantillas/09_cola_completa.cpp) |
 | 10 | [Cola y pila de prioridad](Plantillas/10_cola_prioridad.cpp) |
+| 11 | [Árbol AVL y rotaciones](Plantillas/11_arbol_avl.cpp) |
+| 12 | [Árbol binario general](Plantillas/12_arbol_binario.cpp) |
 
 ---
 
@@ -68,6 +76,8 @@ advertencias y traen un `main` de prueba:
 | Tutorial | Contenido |
 |---|---|
 | [08. Árboles binarios y ABB](Tutorial/08_arboles_binarios.md) | ABB, los tres recorridos, altura, borrado, BFS/DFS |
+| [12. Árboles AVL y rotaciones](Tutorial/12_arboles_avl.md) | factor de equilibrio, rotaciones simples y dobles (LL, RR, LR, RL), inserción y borrado balanceados |
+| [13. Árbol binario general](Tutorial/13_arbol_binario_general.md) | árbol no ordenado, formas (lleno/completo/perfecto), espejo, LCA, diámetro |
 | [09. Complejidad y buenas prácticas](Tutorial/09_complejidad_y_practicas.md) | Big-O de cada operación, 10 errores típicos, checklist de entrega |
 
 ### Fase 5 — Práctica: 18 ejercicios resueltos
@@ -101,12 +111,41 @@ Cada archivo empieza con el **enunciado completo** en un bloque de comentario, s
 
 ---
 
+## 🧪 Prácticas y exámenes
+
+El código suelto que estaba en la raíz quedó agrupado por tipo:
+
+### [`Practicas/`](Practicas/README.md)
+
+| Archivo | Tema |
+|---|---|
+| [`PracticaEDD.cpp`](Practicas/PracticaEDD.cpp) | Código original de lista simple (no compila a propósito; errores analizados en el Tutorial 03) |
+| [`PracticaEDD2.cpp`](Practicas/PracticaEDD2.cpp) | Lista circular doble: reproductor de música (interactiva) |
+| [`PracticaLabPilas.cpp`](Practicas/PracticaLabPilas.cpp) | Pila con arreglo y paso de elementos a una cola |
+| [`PracticaArboles.cpp`](Practicas/PracticaArboles.cpp) | Árbol AVL: cálculo del factor de equilibrio |
+
+### [`Examenes/`](Examenes/README.md)
+
+| Archivo | Tema |
+|---|---|
+| [`Lab1/ExamenLab1Parte1.cpp`](Examenes/Lab1/ExamenLab1Parte1.cpp) | Revertir una lista doblemente enlazada en un recorrido |
+| [`Lab1/ExamenLab1Parte2.cpp`](Examenes/Lab1/ExamenLab1Parte2.cpp) | Eliminar nodos por saltos en lista circular doble |
+| [`Lab2/ExamenLab2Parte1.cpp`](Examenes/Lab2/ExamenLab2Parte1.cpp) | Ordenar una pila usando solo pilas |
+| [`Lab2/ExamenLab2Parte2.cpp`](Examenes/Lab2/ExamenLab2Parte2.cpp) | Evaluar sumas y restas con una pila |
+| [`Arboles/ExamenParte1.cpp`](Examenes/Arboles/ExamenParte1.cpp) | Árbol ordenado por niveles |
+| [`Arboles/ExamenParte2.cpp`](Examenes/Arboles/ExamenParte2.cpp) | Rama de menor suma y árbol binario balanceado |
+
+---
+
 ## ⚙️ Compilar y ejecutar
 
 ### Opción 1 — Todo de un clic (Windows)
 ```powershell
-.\compilar_todo.bat          # compila y ejecuta todos
+.\compilar_todo.bat          # compila y ejecuta todos los ejercicios
 .\compilar_todo.bat 07       # solo el ejercicio 07
+.\compilar_plantillas.bat    # compila y ejecuta las 12 plantillas
+.\compilar_practicas.bat     # compila las prácticas (sin ejecutarlas)
+.\compilar_examenes.bat      # compila los exámenes (sin ejecutarlos)
 ```
 
 ### Opción 2 — Un solo archivo
@@ -124,7 +163,8 @@ pulsa *Build and Run*.
 ## 🚨 Análisis de tu `PracticaEDD.cpp`
 
 Tu código **funciona correctamente** hasta la línea 118. A partir de ahí hay tres errores
-que impiden compilar:
+que impiden compilar (el archivo está en
+[`Practicas/PracticaEDD.cpp`](Practicas/PracticaEDD.cpp)):
 
 | Línea | Problema | Corrección |
 |---|---|---|
