@@ -12,18 +12,14 @@ ejercicios resueltos.
 
 ## Compilar
 
-```powershell
-.\compilar_practicas.bat          # compila todas menos PracticaEDD.cpp (errores intencionales)
-```
-
-O un archivo individual:
+Cada archivo se compila individualmente:
 
 ```powershell
 g++ -std=c++17 -Wall -Wextra -O2 -static Practicas\PracticaArboles.cpp -o Practicas\PracticaArboles.exe
 .\Practicas\PracticaArboles.exe
 ```
 
-El script solo compila; las prácticas interactivas se ejecutan manualmente para no
-quedarse esperando entrada por teclado.
+Las prácticas interactivas se ejecutan manualmente para no quedarse esperando entrada
+por teclado.
 
 Volver al [README principal](../README.md).

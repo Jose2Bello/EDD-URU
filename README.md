@@ -10,8 +10,6 @@ EDD/
 ├── README.md                    <- estás aquí (índice general)
 ├── compilar_todo.bat            <- compila y ejecuta los 18 ejercicios
 ├── compilar_plantillas.bat      <- compila y ejecuta las 12 plantillas
-├── compilar_practicas.bat       <- compila las prácticas (sin ejecutarlas)
-├── compilar_examenes.bat        <- compila los exámenes (sin ejecutarlos)
 ├── Tutorial/                    <- 13 tutoriales en Markdown (léelos en orden)
 ├── Plantillas/                  <- 12 plantillas base listas para copiar y pegar
 ├── Ejercicios/
@@ -144,8 +142,6 @@ El código suelto que estaba en la raíz quedó agrupado por tipo:
 .\compilar_todo.bat          # compila y ejecuta todos los ejercicios
 .\compilar_todo.bat 07       # solo el ejercicio 07
 .\compilar_plantillas.bat    # compila y ejecuta las 12 plantillas
-.\compilar_practicas.bat     # compila las prácticas (sin ejecutarlas)
-.\compilar_examenes.bat      # compila los exámenes (sin ejecutarlos)
 ```
 
 ### Opción 2 — Un solo archivo

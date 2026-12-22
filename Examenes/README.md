@@ -24,20 +24,14 @@ Resoluciones de exámenes y laboratorios, agrupadas por evaluación.
 | [`Arboles/ExamenParte2.cpp`](Arboles/ExamenParte2.cpp) | Rama raíz-hoja de menor suma y árbol binario balanceado con esos nodos | Demostración automática |
 | [`Arboles/examenArbolesBello.rar`](Arboles/examenArbolesBello.rar) | Entrega original empaquetada del examen de árboles | Archivo comprimido |
 
-## Compilar
-
-```powershell
-.\compilar_examenes.bat           # compila todos los .cpp en Examenes\
-```
-
-O un archivo individual:
+Cada archivo se compila individualmente:
 
 ```powershell
 g++ -std=c++17 -Wall -Wextra -O2 -static Examenes\Lab1\ExamenLab1Parte1.cpp -o Examenes\Lab1\ExamenLab1Parte1.exe
 .\Examenes\Lab1\ExamenLab1Parte1.exe
 ```
 
-El script solo compila; los exámenes interactivos se ejecutan manualmente.
+Los exámenes interactivos se ejecutan manualmente.
 
 ## Equivalencias con los nombres originales
 
