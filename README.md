@@ -15,7 +15,7 @@ EDD/
 ├── Ejercicios/
 │   ├── Enunciados/              <- los 18 enunciados, sin resolver
 │   └── Resueltos/               <- los 18 ejercicios con solución comentada
-├── Practicas/                   <- prácticas de clase (incluye PracticaEDD.cpp original)
+├── Practicas/                   <- prácticas de clase 
 └── Examenes/
     ├── Lab1/                    <- examen de laboratorio 1 (partes 1 y 2)
     ├── Lab2/                    <- examen de laboratorio 2 (partes 1 y 2)
